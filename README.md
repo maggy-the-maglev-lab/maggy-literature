@@ -13,30 +13,30 @@ Each entry follows the format:
 ## Project reports 📚
 
 ### 2022
-1. M. Brønstad, J. O. Deila, J. Dyerskog, and M. Langklopp, "Magnetic levitation system: Design, prototyping and testing of a digital PID-controller", B.S. thesis, ITK, NTNU, Trondheim, 2022. [PDF](./2022/2022_NTNU_bachelor_thesis_MJJM.pdf)
-2. A. Morselli, "Re-design of a magnetic levitation platform: from an early prototype to a working system", B.S. thesis, DDD, UNIPD, Padova, 2022. [PDF](./2022/2022_UNIPD_bachelor_thesis_alberto_morselli.pdf)
-3. A. Nicetto, "State Space Observers and Controllers for a Take-Home Magnetic Levitation System", B.S. thesis, DDD, UNIPD, Padova, 2022. [PDF](./2022/2022_UNIPD_bachelor_thesis_andrea_nicetto.pdf)
+1. M. Brønstad, J. O. Deila, J. Dyerskog, and M. Langklopp, "Magnetic levitation system: Design, prototyping and testing of a digital PID-controller", B.S. thesis, ITK, NTNU, Trondheim, 2022. [PDF](./2022/2022_NTNU_bachelor_thesis_MJJM.pdf) &middot; [Published](https://nva.sikt.no/registration/0198ec3768f1-45039c12-da95-47f6-909c-dd6bd5bce5e9)
+2. A. Morselli, "Re-design of a magnetic levitation platform: from an early prototype to a working system", B.S. thesis, DDD, UNIPD, Padova, 2022. [PDF](./2022/2022_UNIPD_bachelor_thesis_alberto_morselli.pdf) &middot; [Published](https://hdl.handle.net/20.500.12608/38009)
+3. A. Nicetto, "State Space Observers and Controllers for a Take-Home Magnetic Levitation System", B.S. thesis, DDD, UNIPD, Padova, 2022. [PDF](./2022/2022_UNIPD_bachelor_thesis_andrea_nicetto.pdf) &middot; [Published](https://hdl.handle.net/20.500.12608/38011)
 4. F. D. Marchi, "Modeling and Control of a Magnetic Levitation System", B.S. thesis, DDD, UNIPD, Padova, 2022. [PDF](./2022/2022_UNIPD_bachelor_thesis_francesco_de_marchi.pdf)
 
 ### 2023
-1. H. A. Engmark, K. T. Hoang, "Modeling and Control of a Magnetic Levitation Platform.", presented at the 22nd IFAC World Congress, Yokohama, 2023 pp. 7276-7281. [PDF](./2023/2023_IFAC_World_Congress_presentation.pdf)
+1. H. A. Engmark, K. T. Hoang, "Modeling and Control of a Magnetic Levitation Platform.", presented at the 22nd IFAC World Congress, Yokohama, 2023 pp. 7276-7281. [PDF](./2023/2023_IFAC_World_Congress_presentation.pdf) &middot; [Published](https://www.sciencedirect.com/science/article/pii/S240589632300705X)
 2. A. Lincetto, "Towards a Pythonic framework for control and analysis of magnetic levitation systems", B.S. thesis, DDD, UNIPD, Padova, 2023. [PDF](./2023/2023_UNIPD_bachelor_thesis_alessandro_lincetto.pdf)
-3. G. Piccolin, "considerations on the software and hardware requirements for the implementation of take-home Maglev control labs", B.S. thesis, DDD, UNIPD, Padova, 2023. [PDF](./2023/2023_UNIPD_bachelor_thesis_giulio_piccolin.pdf)
+3. G. Piccolin, "considerations on the software and hardware requirements for the implementation of take-home Maglev control labs", B.S. thesis, DDD, UNIPD, Padova, 2023. [PDF](./2023/2023_UNIPD_bachelor_thesis_giulio_piccolin.pdf) &middot; [Published](https://hdl.handle.net/20.500.12608/57559)
 4. S. Graffer, "State estimation of a Maglev system with the Luenberger observer", Project thesis, ITK, NTNU, Trondheim, 2023. [PDF](./2023/2023_NTNU_project_thesis_sverre_graffer.pdf)
 5. P. I. D. K. Fosmo, "Control of a magnetic levitation system using feedback linearization", Project thesis, ITK, NTNU, Trondheim, 2023. [PDF](./2023/2023_NTNU_project_thesis_pål_fosmo.pdf)
 6. S. A. Senkaya, "A take home portable MagLev lab for learning electronics and control", Project thesis, ITK, NTNU, Trondheim, 2023. [PDF](./2023/2023_NTNU_project_thesis_sacit_ali_senkaya.pdf)
 
 ### 2024
-1. P. I. D. K. Fosmo, S. A. Senkaya, S. Graffer, H. A. Engmark, D. Varagnolo, "Maggy: Hands-on control learning with a maglev system", M.S. thesis, ITK, NTNU, Trondheim, 2024. [Published](https://ntnuopen.ntnu.no/ntnu-xmlui/handle/11250/3153592)
+1. P. I. D. K. Fosmo, S. A. Senkaya, S. Graffer, H. A. Engmark, D. Varagnolo, "Maggy: Hands-on control learning with a maglev system", M.S. thesis, ITK, NTNU, Trondheim, 2024. [Published](https://nva.sikt.no/registration/0198ec16d981-d149f459-3c6c-4f77-bf9f-cc838957e37f)
 2. P. I. D. K. Fosmo, H. A. Engmark, D. Varagnolo, "Maglev Systems for Control Education", Maglev24, Malmö, 2024. [Published](https://bth.diva-portal.org/smash/get/diva2:1918096/FULLTEXT01.pdf)
 3. A. Dal Bello, "Tracking Visual Markers For Maglev Platforms", B.S. thesis, DSMN, UNIVE, Venezia, 2024. [PDF](./2024/2024_UNIVE_bachelor_thesis_alessandra_dal_bello.pdf)
 4. G. D'Auria, "Computer based state observers for magnet systems", B.S. thesis, DEI, UNIPD, Padova, 2024. [PDF](./2024/2024_UNIPD_bachelor_thesis_giuseppe_d'auria.pdf)
 
 ### 2025
-1. Ø. Damsgaard, "Moving horizon state estimation for predictive control of magnetic levitation systems", M.S. thesis, ITK, NTNU, Trondheim, 2025 [PDF](./2025/2025_MSc_thesis_-_Ørnulf_Damsgaard_-_Moving_horizon_state_estimation_for_predictive_control_of_magnetic_levitation_systems.pdf)
-2. M. Mjelde, "Robust Model Predictive Control for a Magnetic Levitation System", M.S. thesis, ITK, NTNU, Trondheim, 2025 [PDF](./2025/2025_MSc_thesis_-_Mikael_Mjelde_-_Robust_Model_Predictive_Control_for_a_Maglev.pdf)
+1. Ø. Damsgaard, "Moving horizon state estimation for predictive control of magnetic levitation systems", M.S. thesis, ITK, NTNU, Trondheim, 2025 [PDF](./2025/2025_MSc_thesis_-_Ørnulf_Damsgaard_-_Moving_horizon_state_estimation_for_predictive_control_of_magnetic_levitation_systems.pdf) &middot; [Published](https://nva.sikt.no/registration/0199c37ef9cd-ea1efc51-10f8-471d-a362-4c50546cdf53)
+2. M. Mjelde, "Robust Model Predictive Control for a Magnetic Levitation System", M.S. thesis, ITK, NTNU, Trondheim, 2025 [PDF](./2025/2025_MSc_thesis_-_Mikael_Mjelde_-_Robust_Model_Predictive_Control_for_a_Maglev.pdf) &middot; [Published](https://nva.sikt.no/registration/0199c3800801-0d5d78a5-161b-4283-accc-dc4dbf7c0a86)
 3. L. Ongaro, "Adapting a maglev system for the ball and beam control", B.S. thesis, University of Padova, 2025 [PDF](./2025/2025_BSc_thesis_Ongaro_Leonardo_Adapting_a_maglev_system_for_the_ball_and_beam_control.pdf)
-4. M. Palamin, "Comunicazione tra un sistema maglev e dispositivi esterni: implementazione e implicazioni per la didattica sulla Teoria del Controllo", B.S. thesis, University of Padova, 2025 [PDF](./2025/2025_BSc_thesis_Palamin_Manuel_Comunicazione_tra_un_sistema_maglev_e_dispositivi_esterni.pdf)
+4. M. Palamin, "Comunicazione tra un sistema maglev e dispositivi esterni: implementazione e implicazioni per la didattica sulla Teoria del Controllo", B.S. thesis, University of Padova, 2025 [PDF](./2025/2025_BSc_thesis_Palamin_Manuel_Comunicazione_tra_un_sistema_maglev_e_dispositivi_esterni.pdf) &middot; [Published](https://hdl.handle.net/20.500.12608/89670)
 5. T. Chinello, "Bode and Nyquist plots for the analysis and control of a magnetic levitation system", B.S. thesis, University of Padova, 2025 [PDF](./2025/2025_BSc_thesis_Chinello_Tommaso_Bode_and_Nyquist_plots_for_the_analysis_and_control_of_a_magnetic_levitation_system.pdf)
 6. T. A. Jonsson, "Implementation of a Moving Horizon Estimator Using the Acados Framework", M.S. project, ITK, NTNU, Trondheim, 2025 [PDF](./2025/2025_Prosjektoppgave_-_Thomas_Aleksander_Jonsson_-_MHE_for_Maggy.pdf)
 7. E. Bruaset, "Acados-based Implementation of Nonlinear MPC for Magnetic Levitation", M.S. project, ITK, NTNU, Trondheim, 2025 [PDF](./2025/2025_Prosjektoppgave_-_Eivind_Bruaset_-_Acados_for_Maggy.pdf)
