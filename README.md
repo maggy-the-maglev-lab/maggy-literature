@@ -13,7 +13,7 @@ Each entry follows the format:
 ## Project reports 📚
 
 ### 2022
-1. M. Brønstad, J. O. Deila, J. Dyrskog, and M. Langklopp, "Magnetic levitation system: Design, prototyping and testing of a digital PID-controller", B.Sc. thesis, ITK, NTNU, Trondheim, 2022. [PDF](./2022/2022_NTNU_bachelor_thesis_MJJM.pdf) &middot; [Published](https://nva.sikt.no/registration/0198ec3768f1-45039c12-da95-47f6-909c-dd6bd5bce5e9)
+1. M. Brønstad, J. O. Deila, J. Dyrskog, and M. Langklopp, "Magnetic levitation system: Design, prototyping and testing of a digital PID-controller", B.Sc. thesis, ITK, NTNU, Trondheim, 2022. [PDF](./2022/2022_NTNU_bachelor_thesis_MJJM.pdf) &middot; [Poster](./2022/2022_NTNU_bachelor_poster_MJJM-poster.pdf) &middot; [Published](https://nva.sikt.no/registration/0198ec3768f1-45039c12-da95-47f6-909c-dd6bd5bce5e9)
 2. A. Morselli, "Re-design of a magnetic levitation platform: from an early prototype to a working system", B.Sc. thesis, DEI, UNIPD, Padova, 2022. [PDF](./2022/2022_UNIPD_bachelor_thesis_alberto_morselli.pdf) &middot; [Published](https://hdl.handle.net/20.500.12608/38009)
 3. A. Nicetto, "State Space Observers and Controllers for a Take-Home Magnetic Levitation System", B.Sc. thesis, DEI, UNIPD, Padova, 2022. [PDF](./2022/2022_UNIPD_bachelor_thesis_andrea_nicetto.pdf) &middot; [Published](https://hdl.handle.net/20.500.12608/38011)
 4. F. De Marchi, "Modeling and Control of a Magnetic Levitation System", B.Sc. thesis, DEI, UNIPD, Padova, 2022. [PDF](./2022/2022_UNIPD_bachelor_thesis_francesco_de_marchi.pdf)
