@@ -27,7 +27,7 @@ Each entry follows the format:
 6. S. A. Senkaya, "A take home portable MagLev lab for learning electronics and control", Project thesis, ITK, NTNU, Trondheim, 2023. [PDF](./2023/2023_NTNU_project_thesis_sacit_ali_senkaya.pdf)
 
 ### 2024
-1. P. I. D. K. Fosmo, S. A. Senkaya, and S. Graffer, "Maggy: Hands-on control learning with a maglev system", M.Sc. thesis, ITK, NTNU, Trondheim, 2024. [Published](https://nva.sikt.no/registration/0198ec16d981-d149f459-3c6c-4f77-bf9f-cc838957e37f)
+1. P. I. D. K. Fosmo, S. A. Senkaya, and S. Graffer, "Maggy: Hands-on control learning with a maglev system", M.Sc. thesis, ITK, NTNU, Trondheim, 2024. [PDF (Fosmo)](./2024/2024_NTNU_master_thesis_pål_fosmo.pdf) &middot; [PDF (Graffer)](./2024/2024_NTNU_master_thesis_sverre_graffer.pdf) &middot; [Published](https://nva.sikt.no/registration/0198ec16d981-d149f459-3c6c-4f77-bf9f-cc838957e37f)
 2. P. I. D. K. Fosmo, H. A. Engmark, and D. Varagnolo, "A Portable Maglev System for Take-Home Control Education", presented at Maglev 2024, Malmö, 2024. [Published](https://bth.diva-portal.org/smash/get/diva2:1918096/FULLTEXT01.pdf)
 3. A. Dal Bello, "Tracking Visual Markers For Maglev Platforms", B.Sc. thesis, DSMN, UNIVE, Venezia, 2024. [PDF](./2024/2024_UNIVE_bachelor_thesis_alessandra_dal_bello.pdf)
 4. G. D'Auria, "Computer based state observers for magnet systems", B.Sc. thesis, DEI, UNIPD, Padova, 2024. [PDF](./2024/2024_UNIPD_bachelor_thesis_giuseppe_d'auria.pdf)
