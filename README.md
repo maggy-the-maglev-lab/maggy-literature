@@ -30,7 +30,7 @@ Each entry follows the format:
 1. P. I. D. K. Fosmo, S. A. Senkaya, and S. Graffer, "Maggy: Hands-on control learning with a maglev system", M.Sc. thesis, ITK, NTNU, Trondheim, 2024. [PDF (Fosmo)](./2024/2024_NTNU_master_thesis_pål_fosmo.pdf) &middot; [PDF (Graffer)](./2024/2024_NTNU_master_thesis_sverre_graffer.pdf) &middot; [Published](https://nva.sikt.no/registration/0198ec16d981-d149f459-3c6c-4f77-bf9f-cc838957e37f)
 2. P. I. D. K. Fosmo, H. A. Engmark, and D. Varagnolo, "A Portable Maglev System for Take-Home Control Education", presented at Maglev 2024, Malmö, 2024. [Published](https://bth.diva-portal.org/smash/get/diva2:1918096/FULLTEXT01.pdf)
 3. A. Dal Bello, "Tracking Visual Markers For Maglev Platforms", B.Sc. thesis, DSMN, UNIVE, Venezia, 2024. [PDF](./2024/2024_UNIVE_bachelor_thesis_alessandra_dal_bello.pdf)
-4. G. D'Auria, "Computer based state observers for magnet systems", B.Sc. thesis, DEI, UNIPD, Padova, 2024. [PDF](./2024/2024_UNIPD_bachelor_thesis_giuseppe_d'auria.pdf)
+4. G. D'Auria, "Computer based state observers for magnet systems", B.Sc. thesis, DEI, UNIPD, Padova, 2024. [PDF](./2024/2024_UNIPD_bachelor_thesis_giuseppe_d'auria.pdf) &middot; [Published](https://hdl.handle.net/20.500.12608/76836)
 
 ### 2025
 1. Ø. Damsgaard, "Moving Horizon State Estimation for Model Predictive Control of a Magnetic Levitation System", M.Sc. thesis, ITK, NTNU, Trondheim, 2025. [PDF](./2025/2025_MSc_thesis_-_Ørnulf_Damsgaard_-_Moving_horizon_state_estimation_for_predictive_control_of_magnetic_levitation_systems.pdf) &middot; [Published](https://nva.sikt.no/registration/0199c37ef9cd-ea1efc51-10f8-471d-a362-4c50546cdf53)
