@@ -20,7 +20,7 @@ Each entry follows the format:
 
 ### 2023
 1. H. A. Engmark and K. T. Hoang, "Modeling and Control of a Magnetic Levitation Platform", in *IFAC-PapersOnLine* (22nd IFAC World Congress), vol. 56, no. 2, pp. 7276–7281, Yokohama, 2023. [PDF](./2023/2023_IFAC_World_Congress_presentation.pdf) &middot; [Published](https://www.sciencedirect.com/science/article/pii/S240589632300705X)
-2. A. Lincetto, "Towards a Pythonic framework for control and analysis of magnetic levitation systems", B.Sc. thesis, DEI, UNIPD, Padova, 2023. [PDF](./2023/2023_UNIPD_bachelor_thesis_alessandro_lincetto.pdf)
+2. A. Lincetto, "Towards a Pythonic framework for control and analysis of magnetic levitation systems", B.Sc. thesis, DEI, UNIPD, Padova, 2023. [PDF](./2023/2023_UNIPD_bachelor_thesis_alessandro_lincetto.pdf) &middot; [Published](https://hdl.handle.net/20.500.12608/57547)
 3. G. Piccolin, "Considerations on the software and hardware requirements for the implementation of take-home Maglev control labs", B.Sc. thesis, DEI, UNIPD, Padova, 2023. [PDF](./2023/2023_UNIPD_bachelor_thesis_giulio_piccolin.pdf) &middot; [Published](https://hdl.handle.net/20.500.12608/57559)
 4. S. Graffer, "State estimation of a Maglev system with the Luenberger observer", Project thesis, ITK, NTNU, Trondheim, 2023. [PDF](./2023/2023_NTNU_project_thesis_sverre_graffer.pdf)
 5. P. I. D. K. Fosmo, "Control of a magnetic levitation system using feedback linearization", Project thesis, ITK, NTNU, Trondheim, 2023. [PDF](./2023/2023_NTNU_project_thesis_pål_fosmo.pdf)
