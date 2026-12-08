@@ -4,11 +4,7 @@
 
 This repository contains the theses and project reports from students who have contributed to the Maggy project. For an introduction to the project as a whole, the lab material and the other repositories, see the [Maggy organisation page](https://github.com/maggy-the-maglev-lab).
 
-Each entry follows the format:
-
-> Authors, "Title", type, department, university, place, year. [PDF](#) &middot; [Published](#)
-
-`PDF` points to the copy in this repository, and `Published` to where the work is published by the university or publisher. Project reports are usually not published anywhere. 
+Adding new theses? See the guide on [uploading new theses](./docs/uploading.md).
 
 ## Project reports 📚
 
